@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wie läuft Krieg?</title>
-<meta name="claude:search" content="Eine erfundene, augenzwinkernde Geschichte: Senegal gerät in einen Hinterhalt der Alliierten und gewinnt trotzdem. Dazu ein kurzes Kartenspiel 1 gegen 1, bei dem man eine einzige Karte für die Alliierten legt und Senegal sofort gewinnt. Illustrierte Seite in Gelb, Grün und Rot mit Löwe und Savanne.">
+<meta name="claude:search" content="Eine erfundene, augenzwinkernde Geschichte: Senegal wird angegriffen, will sich rächen und wird von seinem Partner Deutschland an die Alliierten verraten. Dazu ein sehr kurzes Kartenspiel 1 gegen 1, bei dem man eine Karte für die Alliierten legt. Illustrierte Seite in Gelb, Grün und Rot mit Löwe und Savanne.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light;--gelb:#fcc62d;--gruen:#07543a;--tief:#043325;--rot:#d3202f;--hell:#fff6d8;--ink:#1d1a10}
@@ -33,11 +33,11 @@ nav a{color:var(--hell);font-weight:600;text-decoration:none;min-height:44px;dis
 .fik{background:var(--tief);color:var(--hell);padding:12px max(5vw,18px);text-align:center;font-size:15px}
 .fik p{margin:auto}
 </style>
-<nav aria-label="Seite"><a href="#geschichte">Geschichte</a><a href="#spiel">Kartenspiel</a><a href="#krieg">Wie ist Krieg?</a></nav>
+<nav aria-label="Seite"><a href="#geschichte">Geschichte</a><a href="#spiel">Kartenspiel</a><a href="#rache">Rache kommt</a></nav>
 <header class="hero">
   <div class="txt">
     <h1>Wie läuft Krieg?</h1>
-    <p>Drei gegen einen, ein Hinterhalt und ein Löwe, der trotzdem gewinnt.</p>
+    <p>Ein Angriff, ein Verrat und ein Löwe, der nichts vergisst.</p>
     <a class="btn" href="#spiel">Karten legen</a>
   </div>
   <svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ein Löwe vor der Sonne in der Savanne">
@@ -72,6 +72,7 @@ nav a{color:var(--hell);font-weight:600;text-decoration:none;min-height:44px;dis
 #geschichte{background:var(--hell)}
 #geschichte .top{display:grid;gap:18px;margin-bottom:34px}
 .map{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px;padding:0;list-style:none;text-align:center;font-weight:800}
+.map small{display:block;font-size:15px;color:var(--rot)}
 .map svg{width:100%;display:block;margin-bottom:8px}
 .ziel{display:flex;align-items:center;justify-content:center;gap:16px;background:var(--gruen);color:var(--hell);padding:14px;font:400 clamp(24px,6vw,38px)/1 "Bowlby One",Impact,sans-serif}
 .ziel svg{width:92px;height:92px}
@@ -80,17 +81,17 @@ nav a{color:var(--hell);font-weight:600;text-decoration:none;min-height:44px;dis
 @media(min-width:680px){.akt{grid-template-columns:repeat(3,minmax(0,1fr))}#geschichte .top{grid-template-columns:1fr 1fr;align-items:end}}
 </style>
 <section class="band" id="geschichte"><div class="in">
-  <div class="top"><h2>Senegal wurde in die Falle gelockt</h2><p>Deutschland, Kurdistan und Italien nennen sich hier die Alliierten. Zusammen haben sie einen ziemlich hinterhältigen Plan geschmiedet.</p></div>
+  <div class="top"><h2>Deutschland hat Senegal verraten</h2><p>Kurdistan und Italien sind die Alliierten. Deutschland stand auf Senegals Seite, bis es die Seite wechselte und Senegal in einen hinterhältigen Hinterhalt lockte.</p></div>
   <ul class="map">
-    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H90V16H0Z" fill="#1b1b1b"/><path d="M0 16H90V32H0Z" fill="#d3202f"/><path d="M0 32H90V48H0Z" fill="#fcc62d"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Deutschland</li>
-    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H90V16H0Z" fill="#d3202f"/><path d="M0 16H90V32H0Z" fill="#fff"/><path d="M0 32H90V48H0Z" fill="#1d8a4c"/><circle cx="45" cy="24" r="10" fill="#fcc62d"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Kurdistan</li>
-    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H30V48H0Z" fill="#1d8a4c"/><path d="M30 0H60V48H30Z" fill="#fff"/><path d="M60 0H90V48H60Z" fill="#d3202f"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Italien</li>
+    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H90V16H0Z" fill="#d3202f"/><path d="M0 16H90V32H0Z" fill="#fff"/><path d="M0 32H90V48H0Z" fill="#1d8a4c"/><circle cx="45" cy="24" r="10" fill="#fcc62d"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Kurdistan<small>Angriff</small></li>
+    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H30V48H0Z" fill="#1d8a4c"/><path d="M30 0H60V48H30Z" fill="#fff"/><path d="M60 0H90V48H60Z" fill="#d3202f"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Italien<small>Angriff</small></li>
+    <li><svg viewBox="0 0 90 70" aria-hidden="true"><path d="M0 0H90V16H0Z" fill="#1b1b1b"/><path d="M0 16H90V32H0Z" fill="#d3202f"/><path d="M0 32H90V48H0Z" fill="#fcc62d"/><path d="M33 53H57L45 69Z" fill="#d3202f"/></svg>Deutschland<small>Verrat</small></li>
   </ul>
   <div class="ziel"><svg aria-hidden="true"><use href="#lion"/></svg>Senegal</div>
   <div class="akt">
-    <div><h3>Die Einladung</h3><p>Die Alliierten laden zu einem freundlichen Kartenabend ein. Senegal kommt gut gelaunt und ohne Verdacht.</p></div>
-    <div><h3>Der Hinterhalt</h3><p>Am Tisch sitzen plötzlich drei Gegner statt einem. Die Karten sind gezinkt, die Tür ist zu.</p></div>
-    <div><h3>Die Antwort</h3><p>Senegal setzt sich, lächelt und nimmt die Karten auf. Am Ende des Tages sind sie die Löwen der Teranga, und sie werden gewinnen.</p></div>
+    <div><h3>Der Angriff</h3><p>Kurdistan und Italien starten einen Angriff auf Senegal. Das lässt Senegal nicht auf sich sitzen.</p></div>
+    <div><h3>Der Plan</h3><p>Senegal will sich rächen und holt sich dafür Deutschland als Partner. Zusammen wollen sie zurückschlagen.</p></div>
+    <div><h3>Der Verrat</h3><p>Deutschland verrät Senegal an die Alliierten und lockt es in den Hinterhalt. Doch am Ende des Tages sind sie die Löwen der Teranga, und sie werden gewinnen.</p></div>
   </div>
 </div></section>
 
@@ -124,8 +125,8 @@ nav a{color:var(--hell);font-weight:600;text-decoration:none;min-height:44px;dis
 #neu{margin-top:18px}
 </style>
 <section class="band" id="spiel"><div class="in">
-  <h2>Schlag den Löwen</h2>
-  <p>Leg eine Karte für die Alliierten. Senegal antwortet mit dem Löwen, und schon ist das Spiel vorbei.</p>
+  <h2>Alliierte gegen Senegal</h2>
+  <p>Du spielst für die Alliierten. Welche Karte legst du?</p>
   <div class="tisch">
     <div class="duell">
       <div><b>Alliierte</b><div id="a"><span class="k leer"></span></div></div>
@@ -139,16 +140,15 @@ nav a{color:var(--hell);font-weight:600;text-decoration:none;min-height:44px;dis
 </div></section>
 
 <style>
-#krieg{background:var(--rot);color:#fff}
-#krieg .in{display:grid;gap:20px}
-#krieg p+p{margin-top:12px}
-@media(min-width:680px){#krieg .in{grid-template-columns:1fr 1fr;gap:48px}}
+#rache{background:var(--rot);color:#fff;text-align:center}
+#rache svg{display:block;width:min(260px,60vw);aspect-ratio:1;margin:0 auto 18px}
+#rache h2{font-size:clamp(40px,11vw,88px)}
 footer{background:var(--tief);color:var(--hell);padding:24px max(5vw,18px);text-align:center;font-size:15px}
 footer p{margin:auto}
 </style>
-<section class="band" id="krieg"><div class="in">
-  <h2>Und wie ist Krieg wirklich?</h2>
-  <div><p>Echter Krieg ist kein Kartenspiel. Menschen verlieren ihr Zuhause, ihre Familie oder ihr Leben, und auch die Sieger verlieren viel.</p><p>Teranga ist Wolof und steht für Gastfreundschaft. Deshalb werden Streitigkeiten hier nur am Kartentisch geklärt.</p></div>
+<section class="band" id="rache"><div class="in">
+  <svg aria-hidden="true"><use href="#lion"/></svg>
+  <h2>Rache kommt.</h2>
 </div></section>
 <footer><p>Erfundene Geschichte, echter Löwenstolz.</p></footer>
 
